@@ -1,0 +1,20 @@
+
+{
+  "name": "Roy Infotech Computer Education ERP",
+  "short_name": "RoyInfotech",
+  "description": "Professional Coaching Management Software for Roy Infotech. Desktop-grade admission and receipt system.",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2991/2991148.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#0f172a",
+  "background_color": "#f1f5f9",
+  "scope": "/",
+  "orientation": "any"
+}
